@@ -1,0 +1,4 @@
+source_ip,event_type,username,action,request_path,status_code,raw_log,occurred_at
+203.0.113.10,web_request,test_user,blocked,/malicious,403,Known malicious IP request,2026-07-24T20:00:00+05:30
+192.168.1.60,web_request,test_user,blocked,/search?q=' or 1=1,403,Possible SQL injection request,2026-07-24T20:01:00+05:30
+10.0.0.20,login_success,admin,allowed,/api/login,200,Normal successful login,2026-07-24T20:02:00+05:30
